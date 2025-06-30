@@ -4,7 +4,7 @@ This module facilitates the extraction of relationships between entities (nodes)
 
 There's also an approach based on the zephyr LLM. Zephyr performed better than mistral for the task.
 
-Key Highlights:
+Key Highlights:-
 
 Model and Tokenizer: Employs the "Babelscape/rebel-large" model and associated tokenizer from the Hugging Face Transformers library.
 
