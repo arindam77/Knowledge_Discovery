@@ -20,6 +20,8 @@ transformers
 
 torch
 
+flask
+
 PyPDF2
 
 pandas
